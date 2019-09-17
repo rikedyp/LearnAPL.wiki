@@ -1,0 +1,2 @@
+`God←{⍺+⍵}`
+`train←('choo'+'choo)`
