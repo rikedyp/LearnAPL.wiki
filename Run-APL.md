@@ -1,0 +1,6 @@
+There are a few APL dialects available to download for free, and most can be tried online without installing anything
+- [Dyalog](https://www.dyalog.com/download-zone.htm) — [TryAPL](https://tryapl.org/?a=%27Hello%2C%20world%21%27&run), [Try it online!](https://tio.run/##SyzI0U2pTMzJT////1Hf1EdtE9Q9UnNy8nUUwvOLclIU1f//BwA "APL (Dyalog Unicode) – Try It Online")
+- [dzaima](https://github.com/dzaima/apl) — [Try It Online!](https://tio.run/##SyzI0U2pSszMTfz//1Hf1EdtE9Q9UnNy8nUUwvOLclIU1f//BwA)
+- [ngn](https://gitlab.com/n9n/apl) — [DEMO](https://n9n.gitlab.io/apl/web/index.html#code=%27Hello%2C%20World%21%27), [Paul L Jackson's web site](https://plj541.github.io/APL.js/), [repl.it](https://repl.it/repls/BusyGoodUserinterface), [Try it online!](https://tio.run/##SyzI0c1Lz/v//1Hf1EdtE9Q9UnNy8nUUwvOLclIU1f//BwA "APL (ngn/apl) – Try It Online")
+- [GNU](https://www.gnu.org/software/apl/) — [try-GNU-APL](http://juergen-sauermann.de/try-GNU-APL)
+- [NARS](http://www.nars2000.org/download/Download.html)
