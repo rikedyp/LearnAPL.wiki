@@ -18,6 +18,6 @@ APL is an array-oriented programming language that will change the way you think
 
 There's an active [APL chat room on Stack Exchange](https://chat.stackexchange.com/rooms/52405/the-apl-orchard).
 
-Dyalog arranges annual week-long [user meetings](https://www.dyalog.com/user-meetings/index.htm).
+Dyalog arranges annual week-long [user meetings](https://www.dyalog.com/user-meetings/index.htm) and monthly webinars. [Videos are available](https://dyalog.tv/) from both.
 
 There are monthly meetings in [UK](https://britishaplassociation.org/) and [Germany](https://www.meetup.com/en-AU/Frankfurt-APLers/), and bi-annual meetings in [Finland](http://www.finnapl.fi/tapahtu.htm).
