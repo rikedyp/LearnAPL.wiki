@@ -6,7 +6,7 @@ APL uses a uniquely versatile array model, much more powerful than the [linked l
 
 [Vector notation](http://help.dyalog.com/16.0/Content/Language/Introduction/Variables/Vector%20Notation.htm)
 
-The below is available in [Jupyter Notebook](https://github.com/Dyalog/dyalog-jupyter-notebooks/blob/master/Arrays.ipynb) format.
+The below is available in [Jupyter Notebook](https://nbviewer.jupyter.org/github/Dyalog/dyalog-jupyter-notebooks/blob/master/Arrays.ipynb) format.
 
 All data in APL resides in arrays. An array is a rectangular collection of numbers, characters and arrays, arranged along zero or more axes. Numbers and characters are 0 dimensional arrays, and are refered to as scalars. Characters are in single quotes.
 
