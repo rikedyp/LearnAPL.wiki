@@ -1,4 +1,4 @@
-GNU APL is a free interpreter and (almost) complete implementation of [[ISO standard 13751|ISO/IEC 13751]] aka. _Programming Language APL, Extended_.
+GNU APL is a free and (almost) complete implementation of Extended APL as specified in [[ISO/IEC 13751:2001]] and is thus similar to [[APL2]]. It runs on GNU/Linux and on Windows using Cygwin, and uses Unicode internally. GNU APL was written and is being maintained by [[Jürgen Sauermann|GNU APL community]].
 
 GNU APL interpreter includes:
 
@@ -8,6 +8,6 @@ GNU APL interpreter includes:
 
 In addition, GNU APL can be scripted.
 
-GNU APL was written and is being maintained by [[Jürgen Sauermann|GNU APL community]].
+Richard Stallman, founder of the GNU Project, had been an early adopter of APL, using it to write a text editor as a high school student in the summer of 1969.
 
 As of recently, there is an (experimental) [online version of GNU APL](http://juergen-sauermann.de/try-GNU-APL).
