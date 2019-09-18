@@ -1,0 +1,1 @@
+Ian Sharp founded [[I. P. Sharp Associates|IPSA]] in December 1964 with the other members of the team ([[Roger Moore]], Ted McDorman, Don Smith, David Oldacre, Brian Daly, and James McSherry) and David Butler shortly after. Reuters purchased I. P. Sharp Associates in 1987, but Ian Sharp continued as president until 1989, when he retired.
