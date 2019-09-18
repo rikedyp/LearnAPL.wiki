@@ -8,7 +8,7 @@
 |**Developers**| **Current:** [[Dyalog]] ∙ [[IBM]] ∙ [[APLNow]] ∙ [[Sudley Place Software]] ∙ [[GNU APL community]] <br> **Historical:** [[MicroAPL]] ∙ [[IPSA]] ∙ [[STSC]] ∙ [[Burroughs]] ∙ [[CDC]] ∙ [[Data General]] ∙ [[DEC]] ∙ [[Harris]] ∙ [[HP]] ∙ [[Siemens]] ∙ [[Xerox]]|
 |**Community**| **Sharing code:** [[List of open source software]] ∙ [[APLcart]]<br>**User groups:** [[BAA]] (UK) ∙ [[SIGAPL]] (USA) ∙ [[FinnAPL]] (Finland) ∙ [[SAUG]] (Switzerland) ∙ [[APL Borealis]] (Canada) ∙ [[SwedAPL]] (Sweden) ∙ [[JAPLA]] (Japan) ∙ [[APL-Germany]] ∙ [[APL et J]] (France)<br>**Forums:** [[Dyalog Forum]] ∙ [[APL2000 DN]] ∙ [[NARS2000 Forum]]<br>**Other:** [[APL Orchard]] ∙ [[Dyalog User Meeting]] ∙ [[Iverson Award]]|
 |**People**|[[Ken Iverson]] ∙ [[Roger Hui]] ∙ [[John Scholes]] ∙ [[Bob Bernecky]] ∙ [[Phil Abrams]] ∙ [[Larry Breed]] ∙ [[Arthur Whitney]] ∙ [[Charles Brenner]] ∙ [[Jim Brown (IBM)]] ∙ [[Adin Falkoff]] ∙ [[Gene McDonnell]] ∙ [[Roger Moore]] ∙ [[Alan Perlis]] ∙ [[Bob Smith]] ∙ [[Morten Kromberg]] ∙ [[Gitte Christensen]] ∙  [[Jon McGrew]] ∙ [[Lynne Shaw]] ∙ [[William Rutiser]] ∙ [[Roy Sykes]] ∙ [[Peter Donnelly]] ∙ [[Donald McIntyre]] ∙ [[Philip Van Cleave]] ∙ [[Al Rose]] ∙ [[Raymond Tisserand]] ∙ [[Clark Wiedmann]] ∙ [[Alex Morrow]] ∙ [[Dan Dyer]] ∙ [[Ian Sharp]] ∙ [[Garth Foster]]
-|**Publications**| **Other:** [[Documentation suites]] ∙ [[Books]] ∙ [[Papers]] ∙ [[Videos]] ∙ [[Periodicals]] ∙ [[Tutorials]] <br>**Standards:** [[ISO 8485:1989]] (APL) ∙ [[ISO/IEC 13751]] (Extended APL) ∙ [[A Dictionary of APL]]|
+|**Publications**| **Standards:** [[ISO 8485:1989]] (APL) ∙ [[ISO/IEC 13751]] (Extended APL) ∙ [[A Dictionary of APL]]<br>**Other:** [[Documentation suites]] ∙ [[Books]] ∙ [[Papers]] ∙ [[Videos]] ∙ [[Periodicals]] ∙ [[Tutorials]]
 
 ---
 
