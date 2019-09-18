@@ -1,0 +1,1 @@
+[[IBM]] APL2 is the canonical [[ISO-IEC-13751]] (Extended APL) implementation. It doesn't have any core language features other than those specified by the ISO standard, but does have a number of powerful [[Quad names]].
