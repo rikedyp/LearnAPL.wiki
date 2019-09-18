@@ -1,0 +1,3 @@
+An APL interpreter written in JavaScript by Nick Nickolov. It can run in a browser or on NodeJS.
+
+ngn/apl supports most primitives, dfns (`{⍺ ⍵}`), nested arrays, complex numbers (`1j2`), infinities (`¯` or `∞`), [[forks and atops|Trains]], strand assignment (`(a b)←c`), indexed assignment (`a[b]←c`), user-defined operators (`{⍺⍺ ⍵⍵}`), but does not support tradfns (`∇R←X f Y`), non-zero index origin (`⎕IO`), comparison tolerance (`⎕CT`), prototypes, [[modified assignment]] (`x+←1`), [[control structures|Keywords]] (`:If`), [[object-oriented features|Object orientated programming]], namespaces.
