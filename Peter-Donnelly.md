@@ -1,0 +1,1 @@
+Pete Donnelly teamed up with [[John Scholes]] and Pauline Brand to acquire what was then [[Dyadic Systems|Dyalog]] in 1990 and guided it through the formative years of [[Dyalog APL]]. In 2005 he went on partial retirement and now lives on the Greek island of Alonissos. He continues to contribute to the writing of the Dyalog APL documentation.
