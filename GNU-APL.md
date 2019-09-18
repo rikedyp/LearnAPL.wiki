@@ -8,4 +8,4 @@ GNU APL interpreter includes:
 
 In addition, GNU APL can be scripted.
 
-GNU APL was written and is being maintained by [[Jürgen Sauermann]]. 
+GNU APL was written and is being maintained by [[Jürgen Sauermann|GNU APL community]]. 
