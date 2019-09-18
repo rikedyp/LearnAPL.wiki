@@ -1,6 +1,8 @@
-Dyalog APL is a modern, array-first, multi-paradigm programming language, which supports functional, object-oriented and imperative programming, based on an APL language kernel.
+Dyalog APL was first released by British company [[Dyalog]] Ltd. in 1983 and, as of 2018, is available for AIX, Linux (including on the Raspberry Pi), macOS and Microsoft Windows platforms. It is based on [[APL2]], with extensions to support object-oriented programming and functional programming. Licences are free for personal/non-commercial use.
 
-At the heart of Dyalog is an ISO/IEC 13751-compliant APL language engine that has been tuned and optimised for more than 30 years. The current Dyalog language has evolved from a classical [[APL2]]-style interpreter into a modern, multi-paradigm programming language. The most important extensions to the original APL language include:
+In 1995, two of the development team - [[John Scholes]] and [[Peter Donnelly]] - were awarded the [[Iverson Award]] for their work on the interpreter. [[Gitte Christensen]] and [[Morten Kromberg]] were joint recipients of the Iverson Award in 2016.
+
+The most important extensions to the original APL language include:
 
 * 1983: Nested arrays: Any element of an array can be another array (APL2)
 * 1990: Namespaces
@@ -9,3 +11,4 @@ At the heart of Dyalog is an ISO/IEC 13751-compliant APL language engine that ha
 * 2006: [[Object orientated programming]], allowing integration with OO frameworks and Microsoft .NET
 * 2014: Point-free or "[[tacit|Train]]" syntax similar to that in the J programming language
 * 2014: Futures and isolates for [[parallel programming|Parallel computing]]
+
